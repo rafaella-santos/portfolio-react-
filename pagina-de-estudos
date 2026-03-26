@@ -1,0 +1,16 @@
+<header>
+  <h1> PAGINA DE ESTUDOS DO TERCEIRO A
+  <h2> Essa pagína foi crida para auxiliar os estudantes do terceiro ano A integrado com o técnico de desenvolvimento de sistemas.
+ 
+       <p> Temos essas linguagens de progamação para se aprofundar <p>
+    <ul>
+	   <li>Python</li>
+	   <li>JAVASCRIPT</li>
+	   <li>HTML</li>
+	   <li>CSS</li>
+	</ul>
+	  
+	  <h3> Python
+	  <p> Para se aprofundar em python recomendamos esse curso de python: <p>
+  <nav> https://www.w3schools.com/python/default.asp </nav>
+  
